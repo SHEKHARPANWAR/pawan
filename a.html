@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipment Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>?? Equipment Management System</h1>
+
+    <div class="dashboard">
+        <div class="card">
+            <h3>Total Equipment</h3>
+            <h2 id="totalCount">0</h2>
+        </div>
+    </div>
+
+    <div class="form-section">
+
+        <input type="text" id="asset" placeholder="Asset Number">
+
+        <input type="text" id="serial" placeholder="Serial Number">
+
+        <input type="date" id="calibration">
+
+        <input type="text" id="location" placeholder="Location">
+
+        <input type="text" id="owner" placeholder="Owner">
+
+        <input type="text" id="dept" placeholder="Department">
+
+        <label class="upload-label">
+            ?? Upload Supporting Document
+        </label>
+
+        <input
+            type="file"
+            id="document"
+            accept=".pdf,.doc,.docx,.txt"
+        >
+
+        <button onclick="addEquipment()">
+            ? Add Equipment
+        </button>
+
+    </div>
+
+    <div class="search-section">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Asset / Serial"
+        >
+
+        <button onclick="searchEquipment()">
+            ?? Search
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+        <tr>
+            <th>Asset No</th>
+            <th>Serial No</th>
+            <th>Calibration</th>
+            <th>Location</th>
+            <th>Owner</th>
+            <th>Department</th>
+            <th>Document</th>
+            <th>Actions</th>
+        </tr>
+
+        </thead>
+
+        <tbody id="tableData"></tbody>
+
+    </table>
+
+    <div id="label"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
